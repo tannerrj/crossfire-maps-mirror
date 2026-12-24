@@ -7,8 +7,8 @@ height 16
 enter_x 3
 enter_y 14
 msg
-Created:  1994-05-20 larry langley (langley@fermat.dartmouth.edu)
-Modified: 2022-07-26 Rick Tanner
+Created:  1994-05-20 Larry Langley
+Modified: 2026-12-24 Rick Tanner
 endmsg
 reset_group portjoseph_church-of-gabriel
 end
@@ -685,22 +685,22 @@ x 6
 y 9
 end
 arch t_rock
+Name Stepping stone
 face glue.111
 x 6
 y 9
 no_pick 1
-Name Stepping stone
 end
 arch cobblestones2
 x 6
 y 10
 end
 arch t_rock
+Name Stepping stone
 face glue.111
 x 6
 y 10
 no_pick 1
-Name Stepping stone
 end
 arch grass
 x 6
