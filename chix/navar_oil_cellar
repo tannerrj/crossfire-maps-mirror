@@ -1,0 +1,1240 @@
+arch map
+name Chix's Lantern & Oil Company - Navar
+difficulty 3
+region navar
+width 10
+height 10
+enter_x 5
+enter_y 4
+msg
+Fuel-only workshop. No automatic buying or selling of equipment.
+endmsg
+end
+arch dungeon_magic
+x 0
+y 0
+end
+arch flagstone
+x 0
+y 0
+end
+arch wwall_2_2_2
+x 0
+y 0
+move_block all
+end
+arch wwall_0
+x 0
+y 0
+move_block all
+end
+arch dungeon_magic
+x 0
+y 1
+end
+arch flagstone
+x 0
+y 1
+end
+arch wwall_2_1_1
+x 0
+y 1
+move_block all
+end
+arch dungeon_magic
+x 0
+y 2
+end
+arch flagstone
+x 0
+y 2
+end
+arch wwall_2_1_1
+x 0
+y 2
+move_block all
+end
+arch dungeon_magic
+x 0
+y 3
+end
+arch flagstone
+x 0
+y 3
+end
+arch wwall_2_1_1
+x 0
+y 3
+move_block all
+end
+arch dungeon_magic
+x 0
+y 4
+end
+arch flagstone
+x 0
+y 4
+end
+arch wwall_2_1_1
+x 0
+y 4
+move_block all
+end
+arch dungeon_magic
+x 0
+y 5
+end
+arch flagstone
+x 0
+y 5
+end
+arch wwall_2_1_2
+x 0
+y 5
+move_block all
+end
+arch dungeon_magic
+x 0
+y 6
+end
+arch flagstone
+x 0
+y 6
+end
+arch wwall_2_1_1
+x 0
+y 6
+move_block all
+end
+arch dungeon_magic
+x 0
+y 7
+end
+arch flagstone
+x 0
+y 7
+end
+arch wwall_2_1_1
+x 0
+y 7
+move_block all
+end
+arch dungeon_magic
+x 0
+y 8
+end
+arch flagstone
+x 0
+y 8
+end
+arch wwall_2_1_1
+x 0
+y 8
+move_block all
+end
+arch dungeon_magic
+x 0
+y 9
+end
+arch flagstone
+x 0
+y 9
+end
+arch wwall_2_2_1
+x 0
+y 9
+move_block all
+end
+arch wwall_0
+x 0
+y 9
+move_block all
+end
+arch dungeon_magic
+x 1
+y 0
+end
+arch flagstone
+x 1
+y 0
+end
+arch wwall_2_1_2
+x 1
+y 0
+move_block all
+end
+arch dungeon_magic
+x 1
+y 1
+end
+arch flagstone
+x 1
+y 1
+end
+arch dungeon_magic
+x 1
+y 2
+end
+arch flagstone
+x 1
+y 2
+end
+arch dungeon_magic
+x 1
+y 3
+end
+arch flagstone
+x 1
+y 3
+end
+arch dungeon_magic
+x 1
+y 4
+end
+arch flagstone
+x 1
+y 4
+end
+arch dungeon_magic
+x 1
+y 5
+end
+arch flagstone
+x 1
+y 5
+end
+arch wwall_2_1_2
+x 1
+y 5
+move_block all
+end
+arch dungeon_magic
+x 1
+y 6
+end
+arch flagstone
+x 1
+y 6
+end
+arch dungeon_magic
+x 1
+y 7
+end
+arch flagstone
+x 1
+y 7
+end
+arch dungeon_magic
+x 1
+y 8
+end
+arch flagstone
+x 1
+y 8
+end
+arch dungeon_magic
+x 1
+y 9
+end
+arch flagstone
+x 1
+y 9
+end
+arch wwall_2_1_2
+x 1
+y 9
+move_block all
+end
+arch dungeon_magic
+x 2
+y 0
+end
+arch flagstone
+x 2
+y 0
+end
+arch wwall_2_1_2
+x 2
+y 0
+move_block all
+end
+arch dungeon_magic
+x 2
+y 1
+end
+arch flagstone
+x 2
+y 1
+end
+arch dungeon_magic
+x 2
+y 2
+end
+arch flagstone
+x 2
+y 2
+end
+arch light4
+x 2
+y 2
+end
+arch dungeon_magic
+x 2
+y 3
+end
+arch flagstone
+x 2
+y 3
+end
+arch dungeon_magic
+x 2
+y 4
+end
+arch flagstone
+x 2
+y 4
+end
+arch dungeon_magic
+x 2
+y 5
+end
+arch flagstone
+x 2
+y 5
+end
+arch wwall_2_1_2
+x 2
+y 5
+move_block all
+end
+arch dungeon_magic
+x 2
+y 6
+end
+arch flagstone
+x 2
+y 6
+end
+arch dungeon_magic
+x 2
+y 7
+end
+arch flagstone
+x 2
+y 7
+end
+arch dungeon_magic
+x 2
+y 8
+end
+arch flagstone
+x 2
+y 8
+end
+arch light4
+x 2
+y 8
+end
+arch dungeon_magic
+x 2
+y 9
+end
+arch flagstone
+x 2
+y 9
+end
+arch wwall_2_1_2
+x 2
+y 9
+move_block all
+end
+arch dungeon_magic
+x 3
+y 0
+end
+arch flagstone
+x 3
+y 0
+end
+arch wwall_2_1_2
+x 3
+y 0
+move_block all
+end
+arch dungeon_magic
+x 3
+y 1
+end
+arch flagstone
+x 3
+y 1
+end
+arch dungeon_magic
+x 3
+y 2
+end
+arch flagstone
+x 3
+y 2
+end
+arch dungeon_magic
+x 3
+y 3
+end
+arch flagstone
+x 3
+y 3
+end
+arch dungeon_magic
+x 3
+y 4
+end
+arch flagstone
+x 3
+y 4
+end
+arch dungeon_magic
+x 3
+y 5
+end
+arch flagstone
+x 3
+y 5
+end
+arch dungeon_magic
+x 3
+y 6
+end
+arch flagstone
+x 3
+y 6
+face beigemarble.111
+end
+arch dungeon_magic
+x 3
+y 7
+end
+arch flagstone
+x 3
+y 7
+face beigemarble.111
+end
+arch dungeon_magic
+x 3
+y 8
+end
+arch flagstone
+x 3
+y 8
+face beigemarble.111
+end
+arch dungeon_magic
+x 3
+y 9
+end
+arch flagstone
+x 3
+y 9
+end
+arch wwall_2_1_2
+x 3
+y 9
+move_block all
+end
+arch dungeon_magic
+x 4
+y 0
+end
+arch flagstone
+x 4
+y 0
+end
+arch wwall_2_1_2
+x 4
+y 0
+move_block all
+end
+arch dungeon_magic
+x 4
+y 1
+end
+arch flagstone
+x 4
+y 1
+end
+arch dungeon_magic
+x 4
+y 2
+end
+arch flagstone
+x 4
+y 2
+end
+arch dungeon_magic
+x 4
+y 3
+end
+arch flagstone
+x 4
+y 3
+end
+arch dungeon_magic
+x 4
+y 4
+end
+arch flagstone
+x 4
+y 4
+end
+arch dungeon_magic
+x 4
+y 5
+end
+arch flagstone
+x 4
+y 5
+end
+arch wwall_2_1_2
+x 4
+y 5
+move_block all
+end
+arch dungeon_magic
+x 4
+y 6
+end
+arch flagstone
+x 4
+y 6
+face beigemarble.111
+end
+arch dungeon_magic
+x 4
+y 7
+end
+arch flagstone
+x 4
+y 7
+face beigemarble.111
+end
+arch dungeon_magic
+x 4
+y 8
+end
+arch flagstone
+x 4
+y 8
+face beigemarble.111
+end
+arch dungeon_magic
+x 4
+y 9
+end
+arch flagstone
+x 4
+y 9
+end
+arch wwall_2_1_2
+x 4
+y 9
+move_block all
+end
+arch dungeon_magic
+x 5
+y 0
+end
+arch flagstone
+x 5
+y 0
+end
+arch wwall_2_1_2
+x 5
+y 0
+move_block all
+end
+arch dungeon_magic
+x 5
+y 1
+end
+arch flagstone
+x 5
+y 1
+end
+arch dungeon_magic
+x 5
+y 2
+end
+arch flagstone
+x 5
+y 2
+end
+arch dungeon_magic
+x 5
+y 3
+end
+arch flagstone
+x 5
+y 3
+end
+arch dungeon_magic
+x 5
+y 4
+end
+arch flagstone
+x 5
+y 4
+end
+arch dungeon_magic
+x 5
+y 5
+end
+arch flagstone
+x 5
+y 5
+end
+arch wwall_2_1_2
+x 5
+y 5
+move_block all
+end
+arch dungeon_magic
+x 5
+y 6
+end
+arch flagstone
+x 5
+y 6
+face beigemarble.111
+end
+arch dungeon_magic
+x 5
+y 7
+end
+arch flagstone
+x 5
+y 7
+face beigemarble.111
+end
+arch dungeon_magic
+x 5
+y 8
+end
+arch flagstone
+x 5
+y 8
+face beigemarble.111
+end
+arch sign
+x 5
+y 8
+name Chix's Lantern & Oil Company
+msg
+EXTINGUISH ALL FLAMES BEFORE REFILLING!
+Stand on the marked marble stones to use workshop commands.
+Extinguish your lantern, then mark it in your main inventory.
+Only purchased, unstacked lanterns are accepted.
+Say: lantern help
+Say: lantern price (free quote)
+Say: lantern refill (purchase missing fuel)
+Say: lantern oil prices
+Say: lantern oil buy standard / lantern oil buy bright
+Portable oil: 20 platinum standard; 40 platinum bright.
+Apply a purchased bottle with an extinguished, marked lantern.
+Amber-orange bottles contain oil; clear bottles are empty. Check the name for grade and quantity.
+Say: lantern oil refresh (free display refresh for existing bottles).
+Full refill: standard 10 platinum; bright 20 platinum.
+Payment: paid silver, gold, platinum, jade or amberium coins
+in main inventory only. Crossfire supplies change.
+Close and unapply all containers before buying portable oil.
+Fuel only. Your equipment is not for sale here.
+May Gaea light your path!
+endmsg
+arch event_say
+name ChixLanternService
+title Python
+slaying /python/services/lantern_refill.py
+end
+end
+arch dungeon_magic
+x 5
+y 9
+end
+arch flagstone
+x 5
+y 9
+end
+arch wwall_2_1_2
+x 5
+y 9
+move_block all
+end
+arch dungeon_magic
+x 6
+y 0
+end
+arch flagstone
+x 6
+y 0
+end
+arch wwall_2_1_2
+x 6
+y 0
+move_block all
+end
+arch dungeon_magic
+x 6
+y 1
+end
+arch flagstone
+x 6
+y 1
+end
+arch dungeon_magic
+x 6
+y 2
+end
+arch flagstone
+x 6
+y 2
+end
+arch dungeon_magic
+x 6
+y 3
+end
+arch flagstone
+x 6
+y 3
+end
+arch dungeon_magic
+x 6
+y 4
+end
+arch flagstone
+x 6
+y 4
+end
+arch stair_up
+x 6
+y 4
+slaying /navar_city/shops/light_shop
+hp 3
+sp 16
+end
+arch dungeon_magic
+x 6
+y 5
+end
+arch flagstone
+x 6
+y 5
+end
+arch wwall_2_1_2
+x 6
+y 5
+move_block all
+end
+arch dungeon_magic
+x 6
+y 6
+end
+arch flagstone
+x 6
+y 6
+face beigemarble.111
+end
+arch dungeon_magic
+x 6
+y 7
+end
+arch flagstone
+x 6
+y 7
+face beigemarble.111
+end
+arch dungeon_magic
+x 6
+y 8
+end
+arch flagstone
+x 6
+y 8
+face beigemarble.111
+end
+arch dungeon_magic
+x 6
+y 9
+end
+arch flagstone
+x 6
+y 9
+end
+arch wwall_2_1_2
+x 6
+y 9
+move_block all
+end
+arch dungeon_magic
+x 7
+y 0
+end
+arch flagstone
+x 7
+y 0
+end
+arch wwall_2_1_2
+x 7
+y 0
+move_block all
+end
+arch dungeon_magic
+x 7
+y 1
+end
+arch flagstone
+x 7
+y 1
+end
+arch dungeon_magic
+x 7
+y 2
+end
+arch flagstone
+x 7
+y 2
+end
+arch light4
+x 7
+y 2
+end
+arch dungeon_magic
+x 7
+y 3
+end
+arch flagstone
+x 7
+y 3
+end
+arch dungeon_magic
+x 7
+y 4
+end
+arch flagstone
+x 7
+y 4
+end
+arch dungeon_magic
+x 7
+y 5
+end
+arch flagstone
+x 7
+y 5
+end
+arch wwall_2_1_2
+x 7
+y 5
+move_block all
+end
+arch dungeon_magic
+x 7
+y 6
+end
+arch flagstone
+x 7
+y 6
+end
+arch dungeon_magic
+x 7
+y 7
+end
+arch flagstone
+x 7
+y 7
+end
+arch dungeon_magic
+x 7
+y 8
+end
+arch flagstone
+x 7
+y 8
+face beigemarble.111
+end
+arch dungeon_magic
+x 7
+y 9
+end
+arch flagstone
+x 7
+y 9
+end
+arch wwall_2_1_2
+x 7
+y 9
+move_block all
+end
+arch dungeon_magic
+x 8
+y 0
+end
+arch flagstone
+x 8
+y 0
+end
+arch wwall_2_1_2
+x 8
+y 0
+move_block all
+end
+arch dungeon_magic
+x 8
+y 1
+end
+arch flagstone
+x 8
+y 1
+end
+arch dungeon_magic
+x 8
+y 2
+end
+arch flagstone
+x 8
+y 2
+end
+arch dungeon_magic
+x 8
+y 3
+end
+arch flagstone
+x 8
+y 3
+end
+arch dungeon_magic
+x 8
+y 4
+end
+arch flagstone
+x 8
+y 4
+end
+arch dungeon_magic
+x 8
+y 5
+end
+arch flagstone
+x 8
+y 5
+end
+arch wwall_2_1_2
+x 8
+y 5
+move_block all
+end
+arch dungeon_magic
+x 8
+y 6
+end
+arch flagstone
+x 8
+y 6
+end
+arch dungeon_magic
+x 8
+y 7
+end
+arch flagstone
+x 8
+y 7
+end
+arch dungeon_magic
+x 8
+y 8
+end
+arch flagstone
+x 8
+y 8
+end
+arch light4
+x 8
+y 8
+end
+arch dungeon_magic
+x 8
+y 9
+end
+arch flagstone
+x 8
+y 9
+end
+arch wwall_2_1_2
+x 8
+y 9
+move_block all
+end
+arch dungeon_magic
+x 9
+y 0
+end
+arch flagstone
+x 9
+y 0
+end
+arch wwall_2_2_3
+x 9
+y 0
+move_block all
+end
+arch wwall_0
+x 9
+y 0
+move_block all
+end
+arch dungeon_magic
+x 9
+y 1
+end
+arch flagstone
+x 9
+y 1
+end
+arch wwall_2_1_1
+x 9
+y 1
+move_block all
+end
+arch dungeon_magic
+x 9
+y 2
+end
+arch flagstone
+x 9
+y 2
+end
+arch wwall_2_1_1
+x 9
+y 2
+move_block all
+end
+arch dungeon_magic
+x 9
+y 3
+end
+arch flagstone
+x 9
+y 3
+end
+arch wwall_2_1_1
+x 9
+y 3
+move_block all
+end
+arch dungeon_magic
+x 9
+y 4
+end
+arch flagstone
+x 9
+y 4
+end
+arch wwall_2_1_1
+x 9
+y 4
+move_block all
+end
+arch dungeon_magic
+x 9
+y 5
+end
+arch flagstone
+x 9
+y 5
+end
+arch wwall_2_1_2
+x 9
+y 5
+move_block all
+end
+arch dungeon_magic
+x 9
+y 6
+end
+arch flagstone
+x 9
+y 6
+end
+arch wwall_2_1_1
+x 9
+y 6
+move_block all
+end
+arch dungeon_magic
+x 9
+y 7
+end
+arch flagstone
+x 9
+y 7
+end
+arch wwall_2_1_1
+x 9
+y 7
+move_block all
+end
+arch dungeon_magic
+x 9
+y 8
+end
+arch flagstone
+x 9
+y 8
+end
+arch wwall_2_1_1
+x 9
+y 8
+move_block all
+end
+arch dungeon_magic
+x 9
+y 9
+end
+arch flagstone
+x 9
+y 9
+end
+arch wwall_2_2_4
+x 9
+y 9
+move_block all
+end
+arch wwall_0
+x 9
+y 9
+move_block all
+end
+arch man
+x 2
+y 1
+name Chix's Navar attendant
+randomitems none
+no_attack 1
+no_damage 1
+no_pick 1
+unaggressive 1
+stand_still 1
+pick_up 0
+will_apply 0
+can_use_range 0
+can_use_skill 0
+can_cast_spell 0
+can_use_bow 0
+can_use_ring 0
+can_use_shield 0
+can_use_armour 0
+can_use_weapon 0
+can_use_scroll 0
+speed -0.08
+exp 0
+arch event_say
+name ChixStaffTalk
+title Python
+slaying /python/services/chix_staff.py
+end
+arch event_time
+name ChixStaffPatrol
+title Python
+slaying /python/services/chix_staff.py
+end
+end
+arch table
+x 2
+y 2
+name Chix service counter
+face table_1.111
+no_pick 1
+move_block all
+value 0
+end
+arch table
+x 3
+y 2
+name Chix service counter
+face table_1.111
+no_pick 1
+move_block all
+value 0
+end
+arch sign
+x 5
+y 1
+name Chix's Lantern & Oil Company
+msg
+Welcome to Chix's Lantern & Oil Company!
+Speak to our attendant: hello, refill, oil, prices, help, Gaea.
+Visit the workshop for fuel purchases.
+May Gaea guide your travels and illuminate your path!
+endmsg
+end
+arch table
+x 7
+y 1
+name decorative lantern display
+face lantern_off.111
+no_pick 1
+move_block all
+value 0
+end
+arch table
+x 8
+y 1
+name decorative lantern display
+face lantern_off.111
+no_pick 1
+move_block all
+value 0
+end
+arch table
+x 1
+y 6
+name sealed display oil barrel
+face barrel.111
+no_pick 1
+move_block all
+value 0
+end
+arch table
+x 1
+y 7
+name sealed display oil barrel
+face barrel.111
+no_pick 1
+move_block all
+value 0
+end
+arch table
+x 7
+y 6
+name decorative workbench
+face workbench.111
+no_pick 1
+move_block all
+value 0
+end
+arch table
+x 8
+y 6
+name decorative workshop shelf
+face bookshelf.111
+no_pick 1
+move_block all
+value 0
+end
+arch table
+x 7
+y 7
+name fixed workshop tool display
+face hammer_1.111
+no_pick 1
+move_block all
+value 0
+end

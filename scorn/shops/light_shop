@@ -2149,6 +2149,13 @@ arch flagstone
 x 18
 y 16
 end
+arch stair_down
+x 18
+y 16
+slaying /chix/scorn_oil_cellar
+hp 5
+sp 4
+end
 arch flagstone
 x 18
 y 17
