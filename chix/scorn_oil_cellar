@@ -4,163 +4,125 @@ difficulty 3
 region scorn
 width 10
 height 10
-enter_x 5
+enter_x 6
 enter_y 4
 msg
+Created:  2026-12-06 Jason Bergmann
+Modified: 2026-12-25 Rick Tanner
 Fuel-only workshop. No automatic buying or selling of equipment.
 endmsg
 end
 arch dungeon_magic
-x 0
-y 0
 end
 arch flagstone
-x 0
-y 0
 end
 arch wwall_2_2_2
-x 0
-y 0
 move_block all
 end
 arch wwall_0
-x 0
-y 0
 move_block all
 end
 arch dungeon_magic
-x 0
 y 1
 end
 arch flagstone
-x 0
 y 1
 end
 arch wwall_2_1_1
-x 0
 y 1
 move_block all
 end
 arch dungeon_magic
-x 0
 y 2
 end
 arch flagstone
-x 0
 y 2
 end
 arch wwall_2_1_1
-x 0
 y 2
 move_block all
 end
 arch dungeon_magic
-x 0
 y 3
 end
 arch flagstone
-x 0
 y 3
 end
 arch wwall_2_1_1
-x 0
 y 3
 move_block all
 end
 arch dungeon_magic
-x 0
 y 4
 end
 arch flagstone
-x 0
 y 4
 end
 arch wwall_2_1_1
-x 0
 y 4
 move_block all
 end
 arch dungeon_magic
-x 0
 y 5
 end
 arch flagstone
-x 0
 y 5
 end
-arch wwall_2_1_2
-x 0
+arch wwall_3_2
 y 5
-move_block all
 end
 arch dungeon_magic
-x 0
 y 6
 end
 arch flagstone
-x 0
 y 6
 end
 arch wwall_2_1_1
-x 0
 y 6
 move_block all
 end
 arch dungeon_magic
-x 0
 y 7
 end
 arch flagstone
-x 0
 y 7
 end
 arch wwall_2_1_1
-x 0
 y 7
 move_block all
 end
 arch dungeon_magic
-x 0
 y 8
 end
 arch flagstone
-x 0
 y 8
 end
 arch wwall_2_1_1
-x 0
 y 8
 move_block all
 end
 arch dungeon_magic
-x 0
 y 9
 end
 arch flagstone
-x 0
 y 9
 end
 arch wwall_2_2_1
-x 0
 y 9
 move_block all
 end
 arch wwall_0
-x 0
 y 9
 move_block all
 end
 arch dungeon_magic
 x 1
-y 0
 end
 arch flagstone
 x 1
-y 0
 end
 arch wwall_2_1_2
 x 1
-y 0
 move_block all
 end
 arch dungeon_magic
@@ -216,6 +178,15 @@ arch flagstone
 x 1
 y 6
 end
+arch table
+name sealed display oil barrel
+face barrel.111
+x 1
+y 6
+value 0
+move_block all
+no_pick 1
+end
 arch dungeon_magic
 x 1
 y 7
@@ -223,6 +194,15 @@ end
 arch flagstone
 x 1
 y 7
+end
+arch table
+name sealed display oil barrel
+face barrel.111
+x 1
+y 7
+value 0
+move_block all
+no_pick 1
 end
 arch dungeon_magic
 x 1
@@ -247,15 +227,12 @@ move_block all
 end
 arch dungeon_magic
 x 2
-y 0
 end
 arch flagstone
 x 2
-y 0
 end
 arch wwall_2_1_2
 x 2
-y 0
 move_block all
 end
 arch dungeon_magic
@@ -265,6 +242,40 @@ end
 arch flagstone
 x 2
 y 1
+end
+arch man
+name Chix's Scorn attendant
+exp 0
+x 2
+y 1
+speed -0.08
+randomitems none
+pick_up 0
+will_apply 0
+can_use_shield 0
+no_pick 1
+unaggressive 1
+can_cast_spell 0
+can_use_scroll 0
+can_use_range 0
+can_use_bow 0
+can_use_armour 0
+can_use_weapon 0
+can_use_ring 0
+stand_still 1
+can_use_skill 0
+no_attack 1
+no_damage 1
+arch event_say
+name ChixStaffTalk
+title Python
+slaying /python/services/chix_staff.py
+end
+arch event_time
+name ChixStaffPatrol
+title Python
+slaying /python/services/chix_staff.py
+end
 end
 arch dungeon_magic
 x 2
@@ -278,34 +289,41 @@ arch light4
 x 2
 y 2
 end
-arch dungeon_magic
+arch table
+name Chix service counter
 x 2
-y 3
-end
-arch flagstone
-x 2
-y 3
-end
-arch dungeon_magic
-x 2
-y 4
-end
-arch flagstone
-x 2
-y 4
-end
-arch dungeon_magic
-x 2
-y 5
-end
-arch flagstone
-x 2
-y 5
-end
-arch wwall_2_1_2
-x 2
-y 5
+y 2
+value 0
 move_block all
+no_pick 1
+end
+arch dungeon_magic
+x 2
+y 3
+end
+arch flagstone
+x 2
+y 3
+end
+arch dungeon_magic
+x 2
+y 4
+end
+arch flagstone
+x 2
+y 4
+end
+arch dungeon_magic
+x 2
+y 5
+end
+arch flagstone
+x 2
+y 5
+end
+arch wwall_1_3
+x 2
+y 5
 end
 arch dungeon_magic
 x 2
@@ -350,15 +368,12 @@ move_block all
 end
 arch dungeon_magic
 x 3
-y 0
 end
 arch flagstone
 x 3
-y 0
 end
 arch wwall_2_1_2
 x 3
-y 0
 move_block all
 end
 arch dungeon_magic
@@ -376,6 +391,15 @@ end
 arch flagstone
 x 3
 y 2
+end
+arch table
+name Chix service counter
+face table_1.111
+x 3
+y 2
+value 0
+move_block all
+no_pick 1
 end
 arch dungeon_magic
 x 3
@@ -406,27 +430,27 @@ x 3
 y 6
 end
 arch flagstone
+face beigemarble.111
 x 3
 y 6
-face beigemarble.111
 end
 arch dungeon_magic
 x 3
 y 7
 end
 arch flagstone
+face beigemarble.111
 x 3
 y 7
-face beigemarble.111
 end
 arch dungeon_magic
 x 3
 y 8
 end
 arch flagstone
+face beigemarble.111
 x 3
 y 8
-face beigemarble.111
 end
 arch dungeon_magic
 x 3
@@ -443,15 +467,12 @@ move_block all
 end
 arch dungeon_magic
 x 4
-y 0
 end
 arch flagstone
 x 4
-y 0
 end
 arch wwall_2_1_2
 x 4
-y 0
 move_block all
 end
 arch dungeon_magic
@@ -494,37 +515,36 @@ arch flagstone
 x 4
 y 5
 end
-arch wwall_2_1_2
+arch wwall_1_4
 x 4
 y 5
-move_block all
 end
 arch dungeon_magic
 x 4
 y 6
 end
 arch flagstone
+face beigemarble.111
 x 4
 y 6
-face beigemarble.111
 end
 arch dungeon_magic
 x 4
 y 7
 end
 arch flagstone
+face beigemarble.111
 x 4
 y 7
-face beigemarble.111
 end
 arch dungeon_magic
 x 4
 y 8
 end
 arch flagstone
+face beigemarble.111
 x 4
 y 8
-face beigemarble.111
 end
 arch dungeon_magic
 x 4
@@ -541,15 +561,12 @@ move_block all
 end
 arch dungeon_magic
 x 5
-y 0
 end
 arch flagstone
 x 5
-y 0
 end
 arch wwall_2_1_2
 x 5
-y 0
 move_block all
 end
 arch dungeon_magic
@@ -559,74 +576,83 @@ end
 arch flagstone
 x 5
 y 1
-end
-arch dungeon_magic
-x 5
-y 2
-end
-arch flagstone
-x 5
-y 2
-end
-arch dungeon_magic
-x 5
-y 3
-end
-arch flagstone
-x 5
-y 3
-end
-arch dungeon_magic
-x 5
-y 4
-end
-arch flagstone
-x 5
-y 4
-end
-arch dungeon_magic
-x 5
-y 5
-end
-arch flagstone
-x 5
-y 5
-end
-arch wwall_2_1_2
-x 5
-y 5
-move_block all
-end
-arch dungeon_magic
-x 5
-y 6
-end
-arch flagstone
-x 5
-y 6
-face beigemarble.111
-end
-arch dungeon_magic
-x 5
-y 7
-end
-arch flagstone
-x 5
-y 7
-face beigemarble.111
-end
-arch dungeon_magic
-x 5
-y 8
-end
-arch flagstone
-x 5
-y 8
-face beigemarble.111
 end
 arch sign
+name Chix's Lantern & Oil Company
+msg
+Welcome to Chix's Lantern & Oil Company!
+Speak to our attendant: hello, refill, oil, prices, help, Gaea.
+Visit the workshop for fuel purchases.
+May Gaea guide your travels and illuminate your path!
+endmsg
+x 5
+y 1
+end
+arch dungeon_magic
+x 5
+y 2
+end
+arch flagstone
+x 5
+y 2
+end
+arch dungeon_magic
+x 5
+y 3
+end
+arch flagstone
+x 5
+y 3
+end
+arch dungeon_magic
+x 5
+y 4
+end
+arch flagstone
+x 5
+y 4
+end
+arch dungeon_magic
+x 5
+y 5
+end
+arch flagstone
+x 5
+y 5
+end
+arch wwall_2_1_2
+x 5
+y 5
+move_block all
+end
+arch dungeon_magic
+x 5
+y 6
+end
+arch flagstone
+face beigemarble.111
+x 5
+y 6
+end
+arch dungeon_magic
+x 5
+y 7
+end
+arch flagstone
+face beigemarble.111
+x 5
+y 7
+end
+arch dungeon_magic
 x 5
 y 8
+end
+arch flagstone
+face beigemarble.111
+x 5
+y 8
+end
+arch sign
 name Chix's Lantern & Oil Company
 msg
 EXTINGUISH ALL FLAMES BEFORE REFILLING!
@@ -649,6 +675,8 @@ Close and unapply all containers before buying portable oil.
 Fuel only. Your equipment is not for sale here.
 May Gaea light your path!
 endmsg
+x 5
+y 8
 arch event_say
 name ChixLanternService
 title Python
@@ -670,15 +698,12 @@ move_block all
 end
 arch dungeon_magic
 x 6
-y 0
 end
 arch flagstone
 x 6
-y 0
 end
 arch wwall_2_1_2
 x 6
-y 0
 move_block all
 end
 arch dungeon_magic
@@ -714,11 +739,11 @@ x 6
 y 4
 end
 arch stair_up
-x 6
-y 4
 slaying /scorn/shops/light_shop
 hp 18
-sp 17
+sp 16
+x 6
+y 4
 end
 arch dungeon_magic
 x 6
@@ -738,27 +763,27 @@ x 6
 y 6
 end
 arch flagstone
+face beigemarble.111
 x 6
 y 6
-face beigemarble.111
 end
 arch dungeon_magic
 x 6
 y 7
 end
 arch flagstone
+face beigemarble.111
 x 6
 y 7
-face beigemarble.111
 end
 arch dungeon_magic
 x 6
 y 8
 end
 arch flagstone
+face beigemarble.111
 x 6
 y 8
-face beigemarble.111
 end
 arch dungeon_magic
 x 6
@@ -775,15 +800,12 @@ move_block all
 end
 arch dungeon_magic
 x 7
-y 0
 end
 arch flagstone
 x 7
-y 0
 end
 arch wwall_2_1_2
 x 7
-y 0
 move_block all
 end
 arch dungeon_magic
@@ -793,6 +815,15 @@ end
 arch flagstone
 x 7
 y 1
+end
+arch table
+name decorative lantern display
+face lantern_off.111
+x 7
+y 1
+value 0
+move_block all
+no_pick 1
 end
 arch dungeon_magic
 x 7
@@ -843,6 +874,15 @@ arch flagstone
 x 7
 y 6
 end
+arch table
+name decorative workbench
+face workbench.111
+x 7
+y 6
+value 0
+move_block all
+no_pick 1
+end
 arch dungeon_magic
 x 7
 y 7
@@ -851,14 +891,23 @@ arch flagstone
 x 7
 y 7
 end
+arch table
+name fixed workshop tool display
+face hammer_1.111
+x 7
+y 7
+value 0
+move_block all
+no_pick 1
+end
 arch dungeon_magic
 x 7
 y 8
 end
 arch flagstone
-x 7
-y 8
 face beigemarble.111
+x 7
+y 8
 end
 arch dungeon_magic
 x 7
@@ -875,15 +924,12 @@ move_block all
 end
 arch dungeon_magic
 x 8
-y 0
 end
 arch flagstone
 x 8
-y 0
 end
 arch wwall_2_1_2
 x 8
-y 0
 move_block all
 end
 arch dungeon_magic
@@ -893,6 +939,15 @@ end
 arch flagstone
 x 8
 y 1
+end
+arch table
+name decorative lantern display
+face lantern_off.111
+x 8
+y 1
+value 0
+move_block all
+no_pick 1
 end
 arch dungeon_magic
 x 8
@@ -938,6 +993,15 @@ end
 arch flagstone
 x 8
 y 6
+end
+arch table
+name decorative workshop shelf
+face bookshelf.111
+x 8
+y 6
+value 0
+move_block all
+no_pick 1
 end
 arch dungeon_magic
 x 8
@@ -974,20 +1038,16 @@ move_block all
 end
 arch dungeon_magic
 x 9
-y 0
 end
 arch flagstone
 x 9
-y 0
 end
 arch wwall_2_2_3
 x 9
-y 0
 move_block all
 end
 arch wwall_0
 x 9
-y 0
 move_block all
 end
 arch dungeon_magic
@@ -1050,10 +1110,9 @@ arch flagstone
 x 9
 y 5
 end
-arch wwall_2_1_2
+arch wwall_3_4
 x 9
 y 5
-move_block all
 end
 arch dungeon_magic
 x 9
@@ -1111,130 +1170,4 @@ arch wwall_0
 x 9
 y 9
 move_block all
-end
-arch man
-x 2
-y 1
-name Chix's Scorn attendant
-randomitems none
-no_attack 1
-no_damage 1
-no_pick 1
-unaggressive 1
-stand_still 1
-pick_up 0
-will_apply 0
-can_use_range 0
-can_use_skill 0
-can_cast_spell 0
-can_use_bow 0
-can_use_ring 0
-can_use_shield 0
-can_use_armour 0
-can_use_weapon 0
-can_use_scroll 0
-speed -0.08
-exp 0
-arch event_say
-name ChixStaffTalk
-title Python
-slaying /python/services/chix_staff.py
-end
-arch event_time
-name ChixStaffPatrol
-title Python
-slaying /python/services/chix_staff.py
-end
-end
-arch table
-x 2
-y 2
-name Chix service counter
-face table_1.111
-no_pick 1
-move_block all
-value 0
-end
-arch table
-x 3
-y 2
-name Chix service counter
-face table_1.111
-no_pick 1
-move_block all
-value 0
-end
-arch sign
-x 5
-y 1
-name Chix's Lantern & Oil Company
-msg
-Welcome to Chix's Lantern & Oil Company!
-Speak to our attendant: hello, refill, oil, prices, help, Gaea.
-Visit the workshop for fuel purchases.
-May Gaea guide your travels and illuminate your path!
-endmsg
-end
-arch table
-x 7
-y 1
-name decorative lantern display
-face lantern_off.111
-no_pick 1
-move_block all
-value 0
-end
-arch table
-x 8
-y 1
-name decorative lantern display
-face lantern_off.111
-no_pick 1
-move_block all
-value 0
-end
-arch table
-x 1
-y 6
-name sealed display oil barrel
-face barrel.111
-no_pick 1
-move_block all
-value 0
-end
-arch table
-x 1
-y 7
-name sealed display oil barrel
-face barrel.111
-no_pick 1
-move_block all
-value 0
-end
-arch table
-x 7
-y 6
-name decorative workbench
-face workbench.111
-no_pick 1
-move_block all
-value 0
-end
-arch table
-x 8
-y 6
-name decorative workshop shelf
-face bookshelf.111
-no_pick 1
-move_block all
-value 0
-end
-arch table
-x 7
-y 7
-name fixed workshop tool display
-face hammer_1.111
-no_pick 1
-move_block all
-value 0
 end

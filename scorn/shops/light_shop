@@ -10,7 +10,7 @@ enter_x 17
 enter_y 17
 msg
 Created: 2002-12-28 Tim Rightnour
-Modified: 2026-07-28 Rick Tanner
+Modified: 2026-12-25 Rick Tanner
 endmsg
 outdoor 1
 end
@@ -2150,11 +2150,11 @@ x 18
 y 16
 end
 arch stair_down
+slaying /chix/scorn_oil_cellar
+hp 6
+sp 4
 x 18
 y 16
-slaying /chix/scorn_oil_cellar
-hp 5
-sp 4
 end
 arch flagstone
 x 18
